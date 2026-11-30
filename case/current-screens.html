@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current booking screens</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #172334; font: 16px/1.5 Arial, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 36px max(16px, 4vw) 64px; }
+h1 { font-size: 2rem; margin: 0 0 20px; }
+h2 { font-size: 1.2rem; margin: 0 0 12px; }
+section { margin-top: 24px; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 4px solid #174585; background: #fff; }
+dt { font-weight: bold; }
+dd { margin: 0 0 12px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+td, th { padding: 10px; border: 1px solid #62758a; text-align: left; vertical-align: top; }
+thead { background: #e7edf7; }
+a { color: #174585; }
+a:focus-visible { outline: 2px solid #174585; outline-offset: 4px; }
+.screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 20px; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid #62758a; border-radius: 12px; }
+figcaption { margin: 8px 0 4px; font-weight: bold; }
+.sample-heading { font-size: 24px; }
+.field-label, .sample-field, .sample-button, .sample-secondary, .sample-message, .swatch { display: block; }
+.sample-field, .sample-button, .sample-secondary { padding: 8px 12px; min-height: 44px; border-radius: 6px; }
+.sample-field { border: 1px solid #62758a; }
+.sample-button { background: #174585; color: #fff; }
+.sample-secondary { border: 1px solid #174585; color: #174585; }
+.sample-message { background: #f1f5f9; border-left: 4px solid #174585; padding: 12px; }
+.swatch { width: 40px; height: 28px; border: 1px solid #62758a; }
+@media print { body { background: white; } main { padding: 0; } figure, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main><h1>Current booking screens</h1>
+<div class="screens"><figure><img src="screens/s01.png" alt="Repair details. Tell us about the item.. Item type Table fan. What is wrong? Rattles when it starts. Next" width="780" height="1400"><figcaption>S01 · Repair details</figcaption></figure><figure><img src="screens/s02.png" alt="Choose a time. Tuesday 8 December. 10:00 Selected. 11:30. Thursday 10 December. 14:00. Next" width="780" height="1400"><figcaption>S02 · Choose a time</figcaption></figure><figure><img src="screens/s03.png" alt="Your contact details. We use this to contact you about the visit.. Name Sam Lee. Email sam@example.invalid. Next" width="780" height="1400"><figcaption>S03 · Your contact details</figcaption></figure><figure><img src="screens/s04.png" alt="Review booking. Check the details below.. Item Table fan · Rattles when it starts. Time Tuesday 8 December · 10:00. Contact Sam Lee · sam@example.invalid. Book" width="780" height="1400"><figcaption>S04 · Review booking</figcaption></figure><figure><img src="screens/s05.png" alt="Done. Your booking was received.. Booking reference RB-204. Time Tuesday 8 December · 10:00. An email is on its way." width="780" height="1400"><figcaption>S05 · Done</figcaption></figure><figure><img src="screens/s06.png" alt="Booking problem. Something went wrong.. Code SLOT_409. Start again" width="780" height="1400"><figcaption>S06 · Booking problem</figcaption></figure></div>
+</main>
+</body>
+</html>

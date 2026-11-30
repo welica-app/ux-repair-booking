@@ -1,0 +1,10 @@
+Screen ID and version
+Screen condition
+Customer action or service result
+Next screen and visible result
+Details kept or cleared
+Part, state and design values
+Asset name and format, if used
+Access check and build check still due
+Change and evidence reference
+Question and owner, if open

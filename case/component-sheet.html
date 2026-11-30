@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starter component sheet</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #172334; font: 16px/1.5 Arial, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 36px max(16px, 4vw) 64px; }
+h1 { font-size: 2rem; margin: 0 0 20px; }
+h2 { font-size: 1.2rem; margin: 0 0 12px; }
+section { margin-top: 24px; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 4px solid #174585; background: #fff; }
+dt { font-weight: bold; }
+dd { margin: 0 0 12px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+td, th { padding: 10px; border: 1px solid #62758a; text-align: left; vertical-align: top; }
+thead { background: #e7edf7; }
+a { color: #174585; }
+a:focus-visible { outline: 2px solid #174585; outline-offset: 4px; }
+.screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 20px; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid #62758a; border-radius: 12px; }
+figcaption { margin: 8px 0 4px; font-weight: bold; }
+.sample-heading { font-size: 24px; }
+.field-label, .sample-field, .sample-button, .sample-secondary, .sample-message, .swatch { display: block; }
+.sample-field, .sample-button, .sample-secondary { padding: 8px 12px; min-height: 44px; border-radius: 6px; }
+.sample-field { border: 1px solid #62758a; }
+.sample-button { background: #174585; color: #fff; }
+.sample-secondary { border: 1px solid #174585; color: #174585; }
+.sample-message { background: #f1f5f9; border-left: 4px solid #174585; padding: 12px; }
+.swatch { width: 40px; height: 28px; border: 1px solid #62758a; }
+@media print { body { background: white; } main { padding: 0; } figure, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main><h1>Starter component sheet</h1>
+
+<table><thead><tr><th scope="col">Part</th><th scope="col">Sample</th><th scope="col">Values</th></tr></thead><tbody>
+<tr><th scope="row">Page heading</th><td><strong class="sample-heading">Visit details</strong></td><td>Arial Bold, 24 px, Ink.</td></tr>
+<tr><th scope="row">Body</th><td>Short detail</td><td>Arial, 16 px, Ink.</td></tr>
+<tr><th scope="row">Labelled field</th><td><span class="field-label">Item type</span><span class="sample-field">Table fan</span></td><td>Label above field. Minimum height 44 px. Border colour Outline.</td></tr>
+<tr><th scope="row">Main action</th><td><span class="sample-button">Continue</span></td><td>Minimum height 44 px. White text on Action.</td></tr>
+<tr><th scope="row">Second action</th><td><span class="sample-secondary">Back</span></td><td>Minimum height 44 px. Action text and outline on White.</td></tr>
+<tr><th scope="row">Message</th><td><span class="sample-message">Message title<br>Message detail</span></td><td>Ink on Paper. A 4 px Action stripe and 12 px inset.</td></tr>
+</tbody></table>
+<section><h2>Canvas and spacing</h2><p>390 × 700 px. Use a 24 px side margin, 8 px within a group and 16 px between groups.</p>
+<table><thead><tr><th scope="col">Name</th><th scope="col">Value</th><th scope="col">Sample</th></tr></thead><tbody>
+<tr><th scope="row">White</th><td>#FFFFFF</td><td><span class="swatch" style="background:#FFFFFF"></span></td></tr>
+<tr><th scope="row">Paper</th><td>#F1F5F9</td><td><span class="swatch" style="background:#F1F5F9"></span></td></tr>
+<tr><th scope="row">Ink</th><td>#172334</td><td><span class="swatch" style="background:#172334"></span></td></tr>
+<tr><th scope="row">Outline</th><td>#62758A</td><td><span class="swatch" style="background:#62758A"></span></td></tr>
+<tr><th scope="row">Action</th><td>#174585</td><td><span class="swatch" style="background:#174585"></span></td></tr>
+</tbody></table></section>
+</main>
+</body>
+</html>

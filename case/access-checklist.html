@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access checklist</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #172334; font: 16px/1.5 Arial, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 36px max(16px, 4vw) 64px; }
+h1 { font-size: 2rem; margin: 0 0 20px; }
+h2 { font-size: 1.2rem; margin: 0 0 12px; }
+section { margin-top: 24px; }
+blockquote { margin: 0; padding: 12px 16px; border-left: 4px solid #174585; background: #fff; }
+dt { font-weight: bold; }
+dd { margin: 0 0 12px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+td, th { padding: 10px; border: 1px solid #62758a; text-align: left; vertical-align: top; }
+thead { background: #e7edf7; }
+a { color: #174585; }
+a:focus-visible { outline: 2px solid #174585; outline-offset: 4px; }
+.screens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 20px; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid #62758a; border-radius: 12px; }
+figcaption { margin: 8px 0 4px; font-weight: bold; }
+.sample-heading { font-size: 24px; }
+.field-label, .sample-field, .sample-button, .sample-secondary, .sample-message, .swatch { display: block; }
+.sample-field, .sample-button, .sample-secondary { padding: 8px 12px; min-height: 44px; border-radius: 6px; }
+.sample-field { border: 1px solid #62758a; }
+.sample-button { background: #174585; color: #fff; }
+.sample-secondary { border: 1px solid #174585; color: #174585; }
+.sample-message { background: #f1f5f9; border-left: 4px solid #174585; padding: 12px; }
+.swatch { width: 40px; height: 28px; border: 1px solid #62758a; }
+@media print { body { background: white; } main { padding: 0; } figure, tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main><h1>Access checklist</h1>
+
+<table><thead><tr><th scope="col">ID</th><th scope="col">In the design</th><th scope="col">In the built website</th></tr></thead><tbody>
+<tr><th scope="row">C1</th><td>Text contrast. At least 4.5:1 for normal text and 3:1 for large text. Large text is at least 24 px regular or about 19 px bold.</td><td>Measure the actual colours, including text over a changing background.</td></tr>
+<tr><th scope="row">C2</th><td>A visible text label for each field and a clear name for each action.</td><td>Check that each visible label is the name read by assistive technology.</td></tr>
+<tr><th scope="row">C3</th><td>A clear message with the error and a next action. Meaning is available without colour.</td><td>Trigger the error and check that a screen reader announces the change at the right time.</td></tr>
+<tr><th scope="row">C4</th><td>Expected focus order and a visible focus mark. Focus shows which control receives the next key press.</td><td>Use Tab and Shift+Tab and activate controls with the keyboard. Check where focus goes after the error.</td></tr>
+<tr><th scope="row">C5</th><td>Use the supplied 44 px action height and check labels at phone size.</td><td>Check actual tap areas and text at narrow widths and with larger text.</td></tr>
+</tbody></table>
+<section><h2>Starter colour readings</h2><ul>
+<li>Ink on White gives 15.83:1.</li>
+<li>Ink on Paper gives 14.45:1.</li>
+<li>White on Action gives 9.43:1.</li>
+<li>Action on White gives 9.43:1.</li>
+</ul></section>
+<p>Contrast thresholds from the Web Content Accessibility Guidelines 2.2, minimum contrast.</p>
+</main>
+</body>
+</html>
